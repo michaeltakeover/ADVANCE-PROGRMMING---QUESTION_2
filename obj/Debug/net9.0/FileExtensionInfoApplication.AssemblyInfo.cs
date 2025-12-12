@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FileExtensionInfoApplication")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+390f5f776976b89f1abb867ad027f42d61141164")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8c88baed562645defa133f57ceb36a29c5f1939f")]
 [assembly: System.Reflection.AssemblyProductAttribute("FileExtensionInfoApplication")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FileExtensionInfoApplication")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
