@@ -1,0 +1,15 @@
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\bin\Debug\net9.0\FileExtensionInfoApplication.exe
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\bin\Debug\net9.0\FileExtensionInfoApplication.deps.json
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\bin\Debug\net9.0\FileExtensionInfoApplication.runtimeconfig.json
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\bin\Debug\net9.0\FileExtensionInfoApplication.dll
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\bin\Debug\net9.0\FileExtensionInfoApplication.pdb
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\obj\Debug\net9.0\FileExtensionInfoApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\obj\Debug\net9.0\FileExtensionInfoApplication.AssemblyInfoInputs.cache
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\obj\Debug\net9.0\FileExtensionInfoApplication.AssemblyInfo.cs
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\obj\Debug\net9.0\FileExtensionInfoApplication.csproj.CoreCompileInputs.cache
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\obj\Debug\net9.0\FileExtensionInfoApplication.sourcelink.json
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\obj\Debug\net9.0\FileExtensionInfoApplication.dll
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\obj\Debug\net9.0\refint\FileExtensionInfoApplication.dll
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\obj\Debug\net9.0\FileExtensionInfoApplication.pdb
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\obj\Debug\net9.0\FileExtensionInfoApplication.genruntimeconfig.cache
+C:\Users\Osayande\Downloads\Project_new\Question_2\FileExtensionInfoApplication\obj\Debug\net9.0\ref\FileExtensionInfoApplication.dll
